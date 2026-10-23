@@ -1,0 +1,133 @@
+                          PROGRAM: STAAD.Pro
+                          VERSION: 26.00.00.340    
+                 9:27:29:91  ENTERING STAAD                                    
+                 9:27:29:92  USING 64 BIT STAAD ENGINE                         
+                 9:27:29:92  ENTERING MAINN                                    
+                 9:27:29:93  START JOB INFORMATION                             
+                 9:27:29:93  INPUT WIDTH 79                                    
+                 9:27:29:93  UNIT METER KN                                     
+                 9:27:29:93  JOINT COORDINATES                                 
+                 9:27:29:93  ENTERING JOINTC                                   
+                 9:27:29:93  JOINTC NEWJ                                 400000
+                 9:27:29:93  MAX NODE NO.                                    27
+                 9:27:29:93  MEMBER INCIDENCES                                 
+                 9:27:29:93  ELEMENT INCIDENCES SH                             
+                 9:27:29:93  ENTERING ELEMEN                                   
+                 9:27:29:93  ELEMENT PROPERTY                                  
+                 9:27:29:93  ENTERING ELEMEN                                   
+                 9:27:29:93  DEFINE MATERIAL START                             
+                 9:27:29:93  MEMBER PROPERTY                                   
+                 9:27:30:13    ++ Finished Reading Member Properties ...       
+                 9:27:30:13  CONSTANTS                                         
+                 9:27:30:13  SUPPORTS                                          
+                 9:27:30:13  ENTERING SUPPORT                                  
+                 9:27:30:13  LOAD 1 LOADTYPE DEAD                              
+                 9:27:30:13  DUPLICATE ELEMENT CHECK                           
+                 9:27:30:13  CHECKING STRUCTURAL INTEGRITY                     
+                 9:27:30:13  CHECK UNCONNECTED JOINTS AND                      
+                 9:27:30:13  CALCULATE MAX JOINT CONNECTIVITY                  
+                 9:27:30:13  MAX CONNECTIVITY                                11
+                 9:27:30:13  CHECK MULTIPLE STRUCTURES                         
+                 9:27:30:13  ENTERING SUPPORT                                  
+                 9:27:30:13  NRJOLD                                           0
+                 9:27:30:13  SUPPORT NOLD                                     0
+                 9:27:30:13  SUPPORT N                                      108
+                 9:27:30:13  BEFORE LOADPR                                     
+                 9:27:30:13  REOPEN AS DIR                                    0
+                 9:27:30:13  ENTER LOADPR                                      
+                 9:27:30:14  PERFORM ANALYSIS                                  
+                 9:27:30:14  pdel iter                                        0
+                 9:27:30:14  MAXIMUM E =                           4.496170E+03
+                 9:27:30:14  MINIMUM E =                           4.496170E+03
+                 9:27:30:14  MBW DOF BAND=                                    1
+                 9:27:30:14  NUMBER OF PRIMARY CASES                          9
+                 9:27:30:14  NUMBER OF CASES                                 68
+                 9:27:30:14  #OF CASES W/ELEM INMEMORY                       68
+                 9:27:30:14  MEMORY FOR MEMBER LOADS                      34272
+                 9:27:30:14  MEMORY FOR DISPLACEMENTS                     11016
+                 9:27:30:14  MEMORY FOR PLATE JOINT DISPLACEMENT          13056
+                 9:27:30:14  MEMORY FOR MEMBER FORCES                     34272
+                 9:27:30:14  Using 64-bit analysis engine                      
+                 9:27:30:14  BEFORE SOLVER 1                                   
+                 9:27:30:14  Start Input for Next Load Case                    
+                 9:27:30:14  case no=    1 seq. no=   1 idynl= 0               
+                 9:27:30:14  MASSSET                                          0
+                 9:27:30:14  LOADEND ISLAVE                                   0
+                 9:27:30:14  Start Input for Next Load Case                    
+                 9:27:30:14  case no=    2 seq. no=   2 idynl= 0               
+                 9:27:30:14  LOADEND ISLAVE                                   0
+                 9:27:30:14  Start Input for Next Load Case                    
+                 9:27:30:14  case no=    3 seq. no=   3 idynl= 0               
+                 9:27:30:14  LOADEND ISLAVE                                   0
+                 9:27:30:14  Start Input for Next Load Case                    
+                 9:27:30:14  case no=    4 seq. no=   4 idynl= 0               
+                 9:27:30:14  LOADEND ISLAVE                                   0
+                 9:27:30:14  Start Input for Next Load Case                    
+                 9:27:30:14  case no=    5 seq. no=   5 idynl= 0               
+                 9:27:30:14  LOADEND ISLAVE                                   0
+                 9:27:30:14  Start Input for Next Load Case                    
+                 9:27:30:14  case no=    6 seq. no=   6 idynl= 0               
+                 9:27:30:14  LOADEND ISLAVE                                   0
+                 9:27:30:14  Start Input for Next Load Case                    
+                 9:27:30:14  case no=    7 seq. no=   7 idynl= 0               
+                 9:27:30:14  LOADEND ISLAVE                                   0
+                 9:27:30:14  Start Input for Next Load Case                    
+                 9:27:30:14  case no=    8 seq. no=   8 idynl= 0               
+                 9:27:30:14  LOADEND ISLAVE                                   0
+                 9:27:30:14  Start Input for Next Load Case                    
+                 9:27:30:14  case no=    9 seq. no=   9 idynl= 0               
+                 9:27:30:14  LOADEND ISLAVE                                   0
+                 9:27:30:14  NVPREV                                           0
+                 9:27:30:14  AMAXNON                               2.624672E+00
+                 9:27:30:14  IRECSIZL=                                     4000
+                 9:27:30:14  MTX BLOCKSIZE=                                 108
+                 9:27:30:14  MI=                                            108
+                 9:27:30:14  NORECL=                                          1
+                 9:27:30:14  NORECL1=                                         1
+                 9:27:30:14  IWORD=                                       32000
+                 9:27:30:14  JRECSIZE=                                     4000
+                 9:27:30:14  IWORDJ=                                      32000
+                 9:27:30:14  IBYTE=                                           4
+                 9:27:30:14  JOINTS=                                         27
+                 9:27:30:14  MEMBERS=                                        42
+                 9:27:30:14  PLATES =                                         8
+                 9:27:30:14  SOLIDS =                                         0
+                 9:27:30:14  NO. OF EQUATIONS=                              108
+                 9:27:30:14  idyn=                                            0
+                 9:27:30:14  ipd=                                             0
+                 9:27:30:14  icablanl=                                        0
+                 9:27:30:14  ++ Processing Element Stiffness Matrix.           
+                 9:27:30:14  NV1                                              9
+                 9:27:30:26  ++ Calculating Element Forces & Reactions.        
+                 9:27:30:27  COMBINATION CASES=                              17
+                 9:27:30:27  MAX CM MEMORY (KILOWORDS)                      279
+                 9:27:30:27  AFTER SOLVER 1                                    
+                 9:27:30:27  REOPEN AS SEQ                                    0
+                 9:27:30:28  FINISH                                            
+                 9:27:30:28  All Commands FINISHed                             
+                 9:27:30:28  Compute Plate Stresses for GUI                    
+                 9:27:30:29  ENTERING ESTRS2                                   
+                 9:27:30:31  RETURNING FROM ESTRS2                             
+                 9:27:30:31  Compute Plate Joint Disp for GUI                  
+                 9:27:30:31  ENTERING EDISPSST                                 
+                 9:27:30:32  DATASAVE for SPRO GUI                             
+                 9:27:30:32  ++ Creating Displacement File (DSP)...            
+                 9:27:30:32  ++ Creating Element Joint Disp File (EDSP)...     
+                 9:27:30:32  ++ Creating Reaction File (REA)...                
+                 9:27:30:33  ++ Creating Section Force File (BEN)...           
+                 9:27:30:33  ENTERING SECTNM110 IQ=                          42
+                 9:27:30:33               NSEC=                              11
+                 9:27:30:33             ISECTN=                               0
+                 9:27:30:35  SECTNM110 DO 925                                  
+                 9:27:30:37  SECTNM110 DO 932                                  
+                 9:27:30:41  ++ Creating Section Force File (BMD)...           
+                 9:27:30:46  ++ Creating Section Displace File (SEC)...        
+                 9:27:30:46  ENTERING ENVLP1 ITYP1=                          -5
+                 9:27:30:46  SECT DISPLACE                                     
+                 9:27:30:50  ++ Creating Section Displace File (SCN)...        
+                 9:27:30:55  ++ Creating Element Stress File (EST)...          
+                 9:27:30:55  ++ Creating Element JT Stress File (EJT)...       
+                 9:27:30:55  ++ Creating Element JT Force File (ECF)...        
+                 9:27:30:56  ALLOCATED CM MEMORY (KILOWORDS)             300000
+                 9:27:30:56  MAX CM MEMORY (KILOWORDS)                      279
+                 9:27:30:56  DBS LONG SEC NAME                                 
