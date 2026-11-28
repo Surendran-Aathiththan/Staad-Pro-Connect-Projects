@@ -1,0 +1,154 @@
+ <h>
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/ 
+                          FX            MY             MZ       LOCATION 
+ =======================================================================
+ <e>
+ <check> EN-1993-1-1-2005
+       1 ST   HD400x382   (STANDARD SECTIONS)
+                           PASS     EC-6.3.1.1         0.006         4
+                       49.97 C          0.00           0.00        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 235         
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  215  N/mm2                         
+       
+   SECTION PROPERTIES (units - cm)
+      Member Length =    500.00
+      Gross Area =  487.00          Net Area =  487.00
+                                                  
+                                      z-axis          y-axis
+      Moment of inertia        :   141000.000       53600.000
+      Plastic modulus          :     7960.000        4030.000
+      Elastic modulus          :     6778.847        2640.394
+      Shear Area               :      359.616         127.384
+      Radius of gyration       :       17.016          10.491
+      Effective Length         :      500.000         500.000
+                                                   
+   DESIGN DATA (units - kN,m)   EUROCODE NO.3 /2005
+      Section Class            :   CLASS 1     
+      Squash Load              :  10470.50
+      Axial force/Squash load  :     0.005
+      GM0 :  1.00          GM1 :  1.00          GM2 :  1.25
+                                                  
+                                      z-axis          y-axis
+      Slenderness ratio (KL/r) :         29.4           47.7
+      Compression Capacity     :      10097.3         8911.2
+      Tension Capacity         :      10470.5        10470.5
+      Moment Capacity          :       1711.4          866.5
+      Reduced Moment Capacity  :       1711.4          866.5
+      Shear Capacity           :       4463.9         1581.2
+     
+   BUCKLING CALCULATIONS (units - kN,m)
+      Lateral Torsional Buckling Moment       MB = 1711.4
+      co-efficients C1 & K : C1 =1.132 K =1.0, Effective Length= 5.000
+      Lateral Torsional Buckling Curve : CURVE b
+      Elastic Critical Moment for LTB,               Mcr   = 11039.9
+      Compression buckling curves:     z-z:  Curve b   y-y:  Curve c
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   EC-6.3.1.1     0.006     4    50.0      0.3     0.0     0.0     0.0
+   EC-6.3.3-661   0.005     4    47.9      0.3     0.0    -0.1     0.0
+   EC-6.3.3-662   0.005     4    47.9      0.3     0.0    -0.1     0.0
+ <e>
+       2 ST   HD400x382   (STANDARD SECTIONS)
+                           PASS     EC-6.2.6-(Y)       0.024         4
+                        6.47 C          0.00          32.34        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 235         
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  215  N/mm2                         
+       
+   SECTION PROPERTIES (units - cm)
+      Member Length =    500.00
+      Gross Area =  487.00          Net Area =  487.00
+                                                  
+                                      z-axis          y-axis
+      Moment of inertia        :   141000.000       53600.000
+      Plastic modulus          :     7960.000        4030.000
+      Elastic modulus          :     6778.847        2640.394
+      Shear Area               :      359.616         127.384
+      Radius of gyration       :       17.016          10.491
+      Effective Length         :      500.000         500.000
+                                                   
+   DESIGN DATA (units - kN,m)   EUROCODE NO.3 /2005
+      Section Class            :   CLASS 1     
+      Squash Load              :  10470.50
+      Axial force/Squash load  :     0.001
+      GM0 :  1.00          GM1 :  1.00          GM2 :  1.25
+                                                  
+                                      z-axis          y-axis
+      Slenderness ratio (KL/r) :         29.4           47.7
+      Compression Capacity     :      10097.3         8911.2
+      Tension Capacity         :      10470.5        10470.5
+      Moment Capacity          :       1711.4          866.5
+      Reduced Moment Capacity  :       1711.4          866.5
+      Shear Capacity           :       4463.9         1581.2
+     
+   BUCKLING CALCULATIONS (units - kN,m)
+      Lateral Torsional Buckling Moment       MB = 1711.4
+      co-efficients C1 & K : C1 =1.132 K =1.0, Effective Length= 5.000
+      Lateral Torsional Buckling Curve : CURVE b
+      Elastic Critical Moment for LTB,               Mcr   = 11039.9
+      Compression buckling curves:     z-z:  Curve b   y-y:  Curve c
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   EC-6.2.9.1     0.019     4     6.5     38.2     0.0    32.3     0.0
+   EC-6.3.3-661   0.014     4     6.5     38.2     0.0    32.3     0.0
+   EC-6.3.3-662   0.020     4     6.5     38.2     0.0    32.3     0.0
+   EC-6.2.5       0.019     4     6.5     38.2     0.0    32.3     0.0
+   EC-6.2.6-(Y)   0.024     4     6.5     38.2     0.0    32.3     0.0
+   EC-6.3.2 LTB   0.019     4     6.5     38.2     0.0    32.3     0.0
+ <e>
+       3 ST   HD400x382   (STANDARD SECTIONS)
+                           PASS     EC-6.3.3-662       0.023         4
+                       38.16 C          0.00          32.34        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 235         
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  215  N/mm2                         
+       
+   SECTION PROPERTIES (units - cm)
+      Member Length =    500.00
+      Gross Area =  487.00          Net Area =  487.00
+                                                  
+                                      z-axis          y-axis
+      Moment of inertia        :   141000.000       53600.000
+      Plastic modulus          :     7960.000        4030.000
+      Elastic modulus          :     6778.847        2640.394
+      Shear Area               :      359.616         127.384
+      Radius of gyration       :       17.016          10.491
+      Effective Length         :      500.000         500.000
+                                                   
+   DESIGN DATA (units - kN,m)   EUROCODE NO.3 /2005
+      Section Class            :   CLASS 1     
+      Squash Load              :  10470.50
+      Axial force/Squash load  :     0.004
+      GM0 :  1.00          GM1 :  1.00          GM2 :  1.25
+                                                  
+                                      z-axis          y-axis
+      Slenderness ratio (KL/r) :         29.4           47.7
+      Compression Capacity     :      10097.3         8911.2
+      Tension Capacity         :      10470.5        10470.5
+      Moment Capacity          :       1711.4          866.5
+      Reduced Moment Capacity  :       1711.4          866.5
+      Shear Capacity           :       4463.9         1581.2
+     
+   BUCKLING CALCULATIONS (units - kN,m)
+      Lateral Torsional Buckling Moment       MB = 1711.4
+      co-efficients C1 & K : C1 =1.132 K =1.0, Effective Length= 5.000
+      Lateral Torsional Buckling Curve : CURVE b
+      Elastic Critical Moment for LTB,               Mcr   = 11039.9
+      Compression buckling curves:     z-z:  Curve b   y-y:  Curve c
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   EC-6.3.1.1     0.007     4    63.5     -6.5     0.0     0.0     0.0
+   EC-6.2.9.1     0.019     4    38.2      6.5     0.0    32.3     0.0
+   EC-6.3.3-661   0.015     4    38.2      6.5     0.0    32.3     0.0
+   EC-6.3.3-662   0.023     4    38.2      6.5     0.0    32.3     0.0
+   EC-6.2.5       0.019     4    38.2      6.5     0.0    32.3     0.0
+   EC-6.2.6-(Y)   0.004     4    38.2      6.5     0.0    32.3     0.0
+   EC-6.3.2 LTB   0.019     4    38.2      6.5     0.0    32.3     0.0
+ <e>

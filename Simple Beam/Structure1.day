@@ -1,0 +1,105 @@
+                          PROGRAM: STAAD.Pro
+                          VERSION: 25.00.00.539    
+                11:37:56:56  ENTERING STAAD                                    
+                11:37:56:57  USING 64 BIT STAAD ENGINE                         
+                11:37:56:57  ENTERING MAINN                                    
+                11:37:56:57  START JOB INFORMATION                             
+                11:37:56:57  INPUT WIDTH 79                                    
+                11:37:56:57  UNIT METER KN                                     
+                11:37:56:57  JOINT COORDINATES                                 
+                11:37:56:57  ENTERING JOINTC                                   
+                11:37:56:57  JOINTC NEWJ                                 400000
+                11:37:56:57  MAX NODE NO.                                     4
+                11:37:56:57  MEMBER INCIDENCES                                 
+                11:37:56:57  DEFINE MATERIAL START                             
+                11:37:56:57  MEMBER PROPERTY 'EURO                             
+                11:37:56:94    ++ Finished Reading Member Properties ...       
+                11:37:56:94  CONSTANTS                                         
+                11:37:56:94  SUPPORTS                                          
+                11:37:56:94  ENTERING SUPPORT                                  
+                11:37:56:94  LOAD 1 LOADTYPE DEAD                              
+                11:37:56:94  DUPLICATE ELEMENT CHECK                           
+                11:37:56:94  CHECKING STRUCTURAL INTEGRITY                     
+                11:37:56:94  CHECK UNCONNECTED JOINTS AND                      
+                11:37:56:94  CALCULATE MAX JOINT CONNECTIVITY                  
+                11:37:56:94  CHECK MULTIPLE STRUCTURES                         
+                11:37:56:94  ENTERING SUPPORT                                  
+                11:37:56:94  NRJOLD                                           0
+                11:37:56:94  SUPPORT NOLD                                     0
+                11:37:56:94  SUPPORT N                                       18
+                11:37:56:94  BEFORE LOADPR                                     
+                11:37:56:94  REOPEN AS DIR                                    0
+                11:37:56:94  ENTER LOADPR                                      
+                11:37:56:95  PERFORM ANALYSIS PRIN                             
+                11:37:56:96  pdel iter                                        0
+                11:37:56:96  MAXIMUM E =                           2.973273E+04
+                11:37:56:96  MINIMUM E =                           2.973273E+04
+                11:37:56:96  MBW DOF BAND=                                    1
+                11:37:56:96  NUMBER OF PRIMARY CASES                          3
+                11:37:56:96  NUMBER OF CASES                                 56
+                11:37:56:96  #OF CASES W/ELEM INMEMORY                       56
+                11:37:56:96  Using 64-bit analysis engine                      
+                11:37:56:96  BEFORE SOLVER 1                                   
+                11:37:56:96  Start Input for Next Load Case                    
+                11:37:56:96  case no=    1 seq. no=   1 idynl= 0               
+                11:37:56:96  MASSSET                                          0
+                11:37:56:96  LOADEND ISLAVE                                   0
+                11:37:56:96  Start Input for Next Load Case                    
+                11:37:56:96  case no=    2 seq. no=   2 idynl= 0               
+                11:37:56:96  LOADEND ISLAVE                                   0
+                11:37:56:97  Start Input for Next Load Case                    
+                11:37:56:97  case no=    3 seq. no=   3 idynl= 0               
+                11:37:56:97  LOADEND ISLAVE                                   0
+                11:37:56:97  NVPREV                                           0
+                11:37:56:97  AMAXNON                               1.640420E+00
+                11:37:56:97  IRECSIZL=                                     4000
+                11:37:56:97  MTX BLOCKSIZE=                                  18
+                11:37:56:97  MI=                                             18
+                11:37:56:97  NORECL=                                          1
+                11:37:56:97  NORECL1=                                         1
+                11:37:56:97  IWORD=                                       32000
+                11:37:56:97  JRECSIZE=                                     4000
+                11:37:56:97  IWORDJ=                                      32000
+                11:37:56:97  IBYTE=                                           4
+                11:37:56:97  JOINTS=                                          4
+                11:37:56:97  MEMBERS=                                         3
+                11:37:56:97  PLATES =                                         0
+                11:37:56:97  SOLIDS =                                         0
+                11:37:56:97  NO. OF EQUATIONS=                               18
+                11:37:56:97  idyn=                                            0
+                11:37:56:97  ipd=                                             0
+                11:37:56:97  icablanl=                                        0
+                11:37:56:97  ++ Processing Element Stiffness Matrix.           
+                11:37:56:97  NV1                                              3
+                11:37:57:12  ++ Calculating Element Forces & Reactions.        
+                11:37:57:14  COMBINATION CASES=                               2
+                11:37:57:14  MAX CM MEMORY (KILOWORDS)                      249
+                11:37:57:14  AFTER SOLVER 1                                    
+                11:37:57:14  REOPEN AS SEQ                                    0
+                11:37:57:14  LOAD LIST 4                                       
+                11:37:57:14  PARAMETER 1                                       
+                11:37:57:15  CHECK CODE ALL                                    
+                11:37:57:15  ENTERING SECTNM110 IQ=                           3
+                11:37:57:15               NSEC=                              11
+                11:37:57:15             ISECTN=                               0
+                11:37:57:17  SECTNM110 DO 925                                  
+                11:37:57:17  SECTNM110 DO 932                                  
+                11:37:57:17  ENTERING ENVLP1 ITYP1=                          -3
+                11:37:57:17  SECT DISPLACE                                     
+                11:37:57:18  Steel/Alum/Timber Design                        52
+                11:37:57:20    ++ Finished Design ...                          
+                11:37:57:20  Steel/Timber Design exit                          
+                11:37:57:20  FINISH                                            
+                11:37:57:20  All Commands FINISHed                             
+                11:37:57:20  DATASAVE for SPRO GUI                             
+                11:37:57:20  ++ Creating Displacement File (DSP)...            
+                11:37:57:21  ++ Creating Reaction File (REA)...                
+                11:37:57:21  ++ Creating Section Force File (BMD)...           
+                11:37:57:21  ++ Creating Section Displace File (SEC)...        
+                11:37:57:21  ENTERING ENVLP1 ITYP1=                          -5
+                11:37:57:21  SECT DISPLACE                                     
+                11:37:57:22  ++ Creating Section Displace File (SCN)...        
+                11:37:57:22  ++ Creating Design information File (DGN)...      
+                11:37:57:22  ALLOCATED CM MEMORY (KILOWORDS)             300000
+                11:37:57:22  MAX CM MEMORY (KILOWORDS)                      256
+                11:37:57:22  DBS LONG SEC NAME                                 
